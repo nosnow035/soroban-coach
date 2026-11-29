@@ -1,0 +1,27 @@
+{
+ "xs": [
+  26.6,
+  156.1,
+  285.6,
+  415.2,
+  544.7,
+  674.3,
+  803.8
+ ],
+ "pitch": 129.54,
+ "rows": [
+  73.3,
+  152.6,
+  176.6,
+  408.4
+ ],
+ "calibrated": true,
+ "digits_shown": "0590459",
+ "n": 7,
+ "score_before": -0.6623,
+ "score_after": -0.1059,
+ "made": "2026-11-11 17:43",
+ "note": "fitted on a board showing 0590459 (read by eye from the camera), not 0000000",
+ "abacus": "B",
+ "adopted": "2026-11-18 14:50"
+}

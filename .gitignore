@@ -1,0 +1,15 @@
+# TouchDesigner のファイル（1つ約180MB。GitHub の上限 100MB をこえるので入れない）
+*.toe
+Backup/
+
+# 指導の記録と、テストの出力（動かすたびに作られる）
+coach/
+test_out/
+
+# 較正の控え（前の結果）
+*.prev.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/

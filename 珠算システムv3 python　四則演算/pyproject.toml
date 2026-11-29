@@ -1,0 +1,16 @@
+[project]
+name = "soroban-coach-v3"
+version = "3.0.0"
+description = "珠算システムv3 (Python版): AR abacus coach with operation-completion detection, without TouchDesigner"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    # mediapipe 0.10.21 still has mp.solutions.hands with its models inside (no download at run time);
+    # it brings opencv-contrib-python, pinned to 4.11 = the OpenCV of TouchDesigner 2025 (slot_cnn.onnx, ArUco)
+    "mediapipe==0.10.21",
+    "opencv-contrib-python==4.11.0.86",
+    "numpy<2",
+    "pillow>=10",
+]
+
+[tool.uv]
+package = false

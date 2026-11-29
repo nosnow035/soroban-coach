@@ -1,0 +1,268 @@
+{
+ "input": {
+  "h": 32,
+  "w": 64,
+  "channels": "BGR",
+  "normalise": "(x - mean) / (std + 1), whole crop"
+ },
+ "classes": [
+  "bead",
+  "rod"
+ ],
+ "augmentation": "base",
+ "test_session_left_out": "",
+ "index": "D:\\研究、レポート\\珠算_操作完了検知\\dataset_split\\slots_20261118\\split.csv",
+ "counts": {
+  "train": 12922,
+  "val": 2800,
+  "test": 3024,
+  "watch": 0
+ },
+ "epochs": 30,
+ "best_val_acc": 1.0,
+ "train_seconds": 555.5,
+ "opencv_check_agree": 1.0,
+ "log": [
+  {
+   "epoch": 1,
+   "loss": 0.0888,
+   "val_acc": 1.0,
+   "train_acc": 0.9728,
+   "val_loss": 0.01272,
+   "lr": 0.002
+  },
+  {
+   "epoch": 2,
+   "loss": 0.0176,
+   "val_acc": 1.0,
+   "train_acc": 0.9954,
+   "val_loss": 0.00506,
+   "lr": 0.001995
+  },
+  {
+   "epoch": 3,
+   "loss": 0.0102,
+   "val_acc": 1.0,
+   "train_acc": 0.9977,
+   "val_loss": 0.009,
+   "lr": 0.001978
+  },
+  {
+   "epoch": 4,
+   "loss": 0.0065,
+   "val_acc": 0.9907,
+   "train_acc": 0.9983,
+   "val_loss": 0.02861,
+   "lr": 0.001951
+  },
+  {
+   "epoch": 5,
+   "loss": 0.0044,
+   "val_acc": 1.0,
+   "train_acc": 0.9991,
+   "val_loss": 0.00167,
+   "lr": 0.001914
+  },
+  {
+   "epoch": 6,
+   "loss": 0.0038,
+   "val_acc": 1.0,
+   "train_acc": 0.9989,
+   "val_loss": 0.00107,
+   "lr": 0.001866
+  },
+  {
+   "epoch": 7,
+   "loss": 0.002,
+   "val_acc": 1.0,
+   "train_acc": 0.9998,
+   "val_loss": 0.0002,
+   "lr": 0.001809
+  },
+  {
+   "epoch": 8,
+   "loss": 0.0071,
+   "val_acc": 0.9957,
+   "train_acc": 0.9976,
+   "val_loss": 0.01615,
+   "lr": 0.001743
+  },
+  {
+   "epoch": 9,
+   "loss": 0.0041,
+   "val_acc": 1.0,
+   "train_acc": 0.999,
+   "val_loss": 0.0017,
+   "lr": 0.001669
+  },
+  {
+   "epoch": 10,
+   "loss": 0.0032,
+   "val_acc": 1.0,
+   "train_acc": 0.9992,
+   "val_loss": 0.00037,
+   "lr": 0.001588
+  },
+  {
+   "epoch": 11,
+   "loss": 0.0019,
+   "val_acc": 1.0,
+   "train_acc": 0.9995,
+   "val_loss": 0.00017,
+   "lr": 0.0015
+  },
+  {
+   "epoch": 12,
+   "loss": 0.002,
+   "val_acc": 1.0,
+   "train_acc": 0.9995,
+   "val_loss": 0.00059,
+   "lr": 0.001407
+  },
+  {
+   "epoch": 13,
+   "loss": 0.001,
+   "val_acc": 1.0,
+   "train_acc": 0.9998,
+   "val_loss": 0.00044,
+   "lr": 0.001309
+  },
+  {
+   "epoch": 14,
+   "loss": 0.0011,
+   "val_acc": 1.0,
+   "train_acc": 0.9998,
+   "val_loss": 0.00012,
+   "lr": 0.001208
+  },
+  {
+   "epoch": 15,
+   "loss": 0.0014,
+   "val_acc": 1.0,
+   "train_acc": 0.9996,
+   "val_loss": 0.00013,
+   "lr": 0.001105
+  },
+  {
+   "epoch": 16,
+   "loss": 0.0008,
+   "val_acc": 1.0,
+   "train_acc": 0.9998,
+   "val_loss": 0.00026,
+   "lr": 0.001
+  },
+  {
+   "epoch": 17,
+   "loss": 0.001,
+   "val_acc": 0.9993,
+   "train_acc": 0.9998,
+   "val_loss": 0.00129,
+   "lr": 0.000895
+  },
+  {
+   "epoch": 18,
+   "loss": 0.0007,
+   "val_acc": 1.0,
+   "train_acc": 1.0,
+   "val_loss": 7e-05,
+   "lr": 0.000792
+  },
+  {
+   "epoch": 19,
+   "loss": 0.0003,
+   "val_acc": 1.0,
+   "train_acc": 1.0,
+   "val_loss": 9e-05,
+   "lr": 0.000691
+  },
+  {
+   "epoch": 20,
+   "loss": 0.001,
+   "val_acc": 1.0,
+   "train_acc": 0.9998,
+   "val_loss": 0.00077,
+   "lr": 0.000593
+  },
+  {
+   "epoch": 21,
+   "loss": 0.0005,
+   "val_acc": 1.0,
+   "train_acc": 0.9999,
+   "val_loss": 0.00019,
+   "lr": 0.0005
+  },
+  {
+   "epoch": 22,
+   "loss": 0.0008,
+   "val_acc": 1.0,
+   "train_acc": 0.9998,
+   "val_loss": 0.00017,
+   "lr": 0.000412
+  },
+  {
+   "epoch": 23,
+   "loss": 0.0006,
+   "val_acc": 1.0,
+   "train_acc": 0.9999,
+   "val_loss": 6e-05,
+   "lr": 0.000331
+  },
+  {
+   "epoch": 24,
+   "loss": 0.0007,
+   "val_acc": 1.0,
+   "train_acc": 0.9998,
+   "val_loss": 0.00011,
+   "lr": 0.000257
+  },
+  {
+   "epoch": 25,
+   "loss": 0.0007,
+   "val_acc": 1.0,
+   "train_acc": 0.9998,
+   "val_loss": 8e-05,
+   "lr": 0.000191
+  },
+  {
+   "epoch": 26,
+   "loss": 0.0004,
+   "val_acc": 1.0,
+   "train_acc": 0.9999,
+   "val_loss": 8e-05,
+   "lr": 0.000134
+  },
+  {
+   "epoch": 27,
+   "loss": 0.0007,
+   "val_acc": 1.0,
+   "train_acc": 0.9998,
+   "val_loss": 7e-05,
+   "lr": 8.6e-05
+  },
+  {
+   "epoch": 28,
+   "loss": 0.0003,
+   "val_acc": 1.0,
+   "train_acc": 1.0,
+   "val_loss": 8e-05,
+   "lr": 4.9e-05
+  },
+  {
+   "epoch": 29,
+   "loss": 0.0005,
+   "val_acc": 1.0,
+   "train_acc": 1.0,
+   "val_loss": 6e-05,
+   "lr": 2.2e-05
+  },
+  {
+   "epoch": 30,
+   "loss": 0.0004,
+   "val_acc": 1.0,
+   "train_acc": 1.0,
+   "val_loss": 6e-05,
+   "lr": 5e-06
+  }
+ ],
+ "made": "2026-11-18 15:53:43"
+}
